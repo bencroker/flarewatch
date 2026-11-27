@@ -3,7 +3,7 @@ import type { WorkerConfig } from '@flarewatch/shared';
 export const workerConfig: WorkerConfig = {
   monitors: [
     {
-      id: 'contentstrategy',
+      id: 'contentstrategy.at',
       name: 'contentstrategy.at',
       method: 'GET',
       target: 'https://contentstrategy.at/admin/login',
@@ -11,31 +11,31 @@ export const workerConfig: WorkerConfig = {
       timeout: 10000,
     },
     {
-      id: 'datastar',
+      id: 'data-star.dev',
       name: 'data-star.dev',
       method: 'GET',
-      target: 'https://data-star.dev/',
+      target: 'https://data-star.dev/admin/login',
       expectedCodes: [200],
       timeout: 10000,
     },
     {
-      id: 'jagati',
+      id: 'jagati.org',
       name: 'jagati.org',
       method: 'GET',
-      target: 'https://jagati.org/wp-login.php',
+      target: 'https://jagati.org/admin/login',
       expectedCodes: [200],
       timeout: 10000,
     },
     {
-      id: 'jagati_dtc',
+      id: 'jagati.org-dtc',
       name: 'jagati.org/dtc',
       method: 'GET',
-      target: 'https://jagati.org/dtc/',
+      target: 'https://jagati.org/dtc/admin/login',
       expectedCodes: [200],
       timeout: 10000,
     },
     {
-      id: 'katrinmove',
+      id: 'katrinmove.com',
       name: 'katrinmove.com',
       method: 'GET',
       target: 'https://katrinmove.com/admin/login',
@@ -43,7 +43,7 @@ export const workerConfig: WorkerConfig = {
       timeout: 10000,
     },
     {
-      id: 'laloupe',
+      id: 'laloupe.com',
       name: 'laloupe.com',
       method: 'GET',
       target: 'https://laloupe.com/admin/login',
@@ -51,7 +51,7 @@ export const workerConfig: WorkerConfig = {
       timeout: 10000,
     },
     {
-      id: 'nomadicwanderers',
+      id: 'nomadicwanderers.world',
       name: 'nomadicwanderers.world',
       method: 'GET',
       target: 'https://nomadicwanderers.world/admin/login',
@@ -59,7 +59,7 @@ export const workerConfig: WorkerConfig = {
       timeout: 10000,
     },
     {
-      id: 'putyourlightson',
+      id: 'putyourlightson.com',
       name: 'putyourlightson.com',
       method: 'GET',
       target: 'https://putyourlightson.com/admin/login',
@@ -67,7 +67,7 @@ export const workerConfig: WorkerConfig = {
       timeout: 10000,
     },
     {
-      id: 'sarahwaring',
+      id: 'sarahwaring.co.uk',
       name: 'sarahwaring.co.uk',
       method: 'GET',
       target: 'https://sarahwaring.co.uk/admin/login',
@@ -75,7 +75,7 @@ export const workerConfig: WorkerConfig = {
       timeout: 10000,
     },
     {
-      id: 'sharanagati',
+      id: 'sharanagati-yogahaus.com',
       name: 'sharanagati-yogahaus.com',
       method: 'GET',
       target: 'https://sharanagati-yogahaus.com/admin/login',
@@ -83,7 +83,7 @@ export const workerConfig: WorkerConfig = {
       timeout: 10000,
     },
     {
-      id: 'the_m_horizon',
+      id: 'the-m-horizon.com',
       name: 'the-m-horizon.com',
       method: 'GET',
       target: 'https://the-m-horizon.com/admin/login',
@@ -91,10 +91,10 @@ export const workerConfig: WorkerConfig = {
       timeout: 10000,
     },
     {
-      id: 'putyourlightson_play',
+      id: 'play.putyourlightson.com',
       name: 'play.putyourlightson.com',
       method: 'GET',
-      target: 'https://play.putyourlightson.com/',
+      target: 'https://play.putyourlightson.com/admin/login',
       expectedCodes: [200],
       timeout: 10000,
     },
