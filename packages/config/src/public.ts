@@ -14,11 +14,11 @@ export const pageConfig: PageConfig = {
       'katrinmove.com',
       'laloupe.com',
       'nomadicwanderers.world',
+      'play.putyourlightson.com',
       'putyourlightson.com',
       'sarahwaring.co.uk',
       'sharanagati-yogahaus.com',
       'the-m-horizon.com',
-      'play.putyourlightson.com',
     ],
   },
 };
