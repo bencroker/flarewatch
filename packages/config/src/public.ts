@@ -6,6 +6,7 @@ export const pageConfig: PageConfig = {
   visibility: 'private',
   group: {
     Websites: [
+      '00.cos.putyourlightson.dev',
       'contentstrategy.at',
       'data-star.dev',
       'jagati.org',
