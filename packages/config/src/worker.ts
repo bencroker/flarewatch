@@ -3,18 +3,18 @@ import type { WorkerConfig } from '@flarewatch/shared';
 export const workerConfig: WorkerConfig = {
   monitors: [
     {
-      id: 'contentstrategy.at',
-      name: 'contentstrategy.at',
-      method: 'GET',
-      target: 'https://contentstrategy.at/admin/login',
-      expectedCodes: [200],
-      timeout: 10000,
-    },
-    {
       id: '00.cos.putyourlightson.dev',
       name: '00.cos.putyourlightson.dev',
       method: 'GET',
       target: 'https://00.cos.putyourlightson.dev/admin/login',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
+    {
+      id: 'contentstrategy.at',
+      name: 'contentstrategy.at',
+      method: 'GET',
+      target: 'https://contentstrategy.at/admin/login',
       expectedCodes: [200],
       timeout: 10000,
     },
