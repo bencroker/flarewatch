@@ -11,6 +11,14 @@ export const workerConfig: WorkerConfig = {
       timeout: 10000,
     },
     {
+      id: '00.cos.putyourlightson.dev',
+      name: '00.cos.putyourlightson.dev',
+      method: 'GET',
+      target: 'https://00.cos.putyourlightson.dev/admin/login',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
+    {
       id: 'data-star.dev',
       name: 'data-star.dev',
       method: 'GET',
