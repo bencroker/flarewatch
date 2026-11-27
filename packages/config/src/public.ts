@@ -1,10 +1,8 @@
-
 import type { PageConfig } from '@flarewatch/shared';
 
 export const pageConfig: PageConfig = {
   title: 'Site Status',
   timezone: 'Europe/Vienna',
-  links: [],
   group: {
     Websites: [
       'contentstrategy',
