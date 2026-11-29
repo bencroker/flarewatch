@@ -19,6 +19,7 @@ export const pageConfig: PageConfig = {
       'sarahwaring.co.uk',
       'sharanagati-yogahaus.com',
       'the-m-horizon.com',
+      'wilderfound.com',
     ],
   },
 };

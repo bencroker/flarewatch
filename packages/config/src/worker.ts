@@ -106,6 +106,14 @@ export const workerConfig: WorkerConfig = {
       expectedCodes: [200],
       timeout: 10000,
     },
+    {
+      id: 'wilderfound.com',
+      name: 'wilderfound.com',
+      method: 'GET',
+      target: 'https://wilderfound.com/',
+      expectedCodes: [200],
+      timeout: 10000,
+    },
   ],
   notification: {
     gracePeriod: 2,
